@@ -11,7 +11,7 @@ public class BurpExtender extends JPanel implements IBurpExtender
     static JScrollPane frame;
     public static PrintWriter output;
     public static String project_Name="CVSS Calculator";
-    private static final String project_Version="0.3.1";
+    private static final String project_Version="1.0";
     
     public BurpExtender() {
 //        this.historyModel = (DefaultTableModel)mainPanel.historyTable.getModel();

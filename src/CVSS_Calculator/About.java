@@ -43,7 +43,7 @@ public class About extends javax.swing.JPanel {
 
         aboutTable.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {"Version", "0.1"},
+                {"Version", "1.0"},
                 {"Creator", "Moein Fatehi"},
                 {"Email", "moein.fatehi@gmail.com"},
                 {"Website", "moeinfatehi.ir"},

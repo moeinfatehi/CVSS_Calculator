@@ -93,7 +93,7 @@
                       <Data value="License"/>
                     </Column>
                     <Column editable="false" title="Project_Name" type="java.lang.Object">
-                      <Data value="0.1"/>
+                      <Data value="1.0"/>
                       <Data value="Moein Fatehi"/>
                       <Data value="moein.fatehi@gmail.com"/>
                       <Data value="moeinfatehi.ir"/>
