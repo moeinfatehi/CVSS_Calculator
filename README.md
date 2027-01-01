@@ -23,10 +23,17 @@
 5. A new tab for "CVSS Calculator" will be added to the Burp Suite interface.
 
 ## Build From Source Code
-1. Ensure you have [Gradle](https://gradle.org/install/) installed.
+1. Install a JDK, version 17 or newer. You do not need Gradle: the repository
+   ships a Gradle wrapper that fetches the right version on first run.
 2. Clone the repository: `git clone https://github.com/moeinfatehi/CVSS_Calculator`
-3. Navigate to the main directory (where `build.gradle` exists) and run: `gradle makeJar`
-4. The Jar file will be generated in `build/libs/CVSS_Calculator.jar`
+3. Navigate to the main directory (where `build.gradle` exists) and run `./gradlew makeJar`
+   (`gradlew.bat makeJar` on Windows).
+4. The jar file will be generated at `build/libs/CVSS_Calculator.jar`. That is the file to
+   load into Burp.
+
+The build deliberately does not package the Burp Extender API into the jar. Burp provides
+those interfaces itself, and a jar that carries its own copy of them will be refused by
+Burp's extension loader.
 
 ## How to Use CVSS_Calculator
 After adding the extension to Burp Suite, a new tab will be available where you can access both CVSS v2 and v3.1 calculators in separate tabs. Simply input the relevant metrics, and the tool will calculate the CVSS scores for you.
